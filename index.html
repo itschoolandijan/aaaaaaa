@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#031a2b">
+  <title>DEEP OCEAN — Explore the Unknown</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">🌊 DEEP<span>OCEAN</span></a>
+
+    <nav>
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#explore" data-i18n="explore">Kashf etish</a>
+      <a href="#zones" data-i18n="zones">Okean zonalari</a>
+      <a href="#about" data-i18n="about">Biz haqimizda</a>
+    </nav>
+
+    <div class="actions">
+      <select id="language" aria-label="Language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" aria-label="Change theme">☀️</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="eyebrow">OKEANNING SIRLI OLAMI</span>
+        <h1 data-i18n="heroTitle">Okean tubidagi<br><span>noma’lum dunyo</span></h1>
+        <p data-i18n="heroText">
+          Dengiz hayvonlari, sirli jonzotlar, marjon riflari va
+          suv ostidagi ajoyib tabiatni kashf eting.
+        </p>
+        <a href="#explore" class="primary-btn" data-i18n="discover">Okeanni kashf etish ↓</a>
+      </div>
+
+      <div class="depth-card">
+        <span>🌊</span>
+        <strong>11,000 m</strong>
+        <small data-i18n="deepest">Okeanning eng chuqur nuqtasi</small>
+      </div>
+
+      <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <section class="stats">
+      <div><strong>70%</strong><span data-i18n="stat1">Yer yuzasining okeanlar bilan qoplangan qismi</span></div>
+      <div><strong>5</strong><span data-i18n="stat2">Asosiy okean</span></div>
+      <div><strong>200K+</strong><span data-i18n="stat3">Ilmiy tavsiflangan dengiz turlari</span></div>
+      <div><strong>11 KM</strong><span data-i18n="stat4">Eng chuqur hudud</span></div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <span class="eyebrow dark-text" data-i18n="smallTitle">SUV OSTI ENSIKLOPEDIYASI</span>
+        <h2 data-i18n="exploreTitle">Okean sirlarini o‘rganing</h2>
+        <p data-i18n="exploreText">Suv ostidagi hayot va tabiat bilan tanishing.</p>
+      </div>
+
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="search" type="search" placeholder="Qidirish..." data-i18n-placeholder="search">
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-category="all" data-i18n="all">Barchasi</button>
+        <button class="filter" data-category="fish" data-i18n="fish">Baliqlar</button>
+        <button class="filter" data-category="mammals" data-i18n="mammals">Dengiz sutemizuvchilari</button>
+        <button class="filter" data-category="creatures" data-i18n="creatures">Boshqa jonzotlar</button>
+        <button class="filter" data-category="nature" data-i18n="nature">Suv osti tabiati</button>
+      </div>
+
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="zones-section" id="zones">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="zoneLabel">OKEANNING QATLAMLARI</span>
+        <h2 data-i18n="zoneTitle">Chuqurlikka sayohat</h2>
+        <p data-i18n="zoneText">Quyosh nuri yetib boradigan joylardan mutlaq qorong‘ilikka qadar.</p>
+      </div>
+
+      <div class="zones">
+        <article class="zone">
+          <span>☀️</span>
+          <h3 data-i18n="zone1">Quyoshli zona</h3>
+          <strong>0–200 m</strong>
+          <p data-i18n="zone1Text">Quyosh nuri yetib boradi. Fotosintez va ko‘plab dengiz hayoti shu qatlamda uchraydi.</p>
+        </article>
+        <article class="zone">
+          <span>🌘</span>
+          <h3 data-i18n="zone2">Alacakaranlık zona</h3>
+          <strong>200–1,000 m</strong>
+          <p data-i18n="zone2Text">Yorug‘lik juda kamayadi. Bu qatlamda ko‘plab o‘ziga xos jonzotlar yashaydi.</p>
+        </article>
+        <article class="zone">
+          <span>🌑</span>
+          <h3 data-i18n="zone3">Yarim tun zonasi</h3>
+          <strong>1,000–4,000 m</strong>
+          <p data-i18n="zone3Text">Quyosh nuri yetib bormaydi. Suv sovuq va bosim juda yuqori.</p>
+        </article>
+        <article class="zone">
+          <span>🖤</span>
+          <h3 data-i18n="zone4">Abissal zona</h3>
+          <strong>4,000–6,000 m</strong>
+          <p data-i18n="zone4Text">Okeanning juda chuqur, qorong‘i va sovuq hududi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-image"></div>
+      <div>
+        <span class="eyebrow dark-text" data-i18n="aboutLabel">BIZNING MAQSADIMIZ</span>
+        <h2 data-i18n="aboutTitle">Okean — Yerning yashirin xazinasi</h2>
+        <p data-i18n="aboutText">
+          Okeanlar iqlimni tartibga solishda, suv aylanishida va
+          Yer hayotini saqlashda muhim rol o‘ynaydi. Ularni o‘rganish
+          va himoya qilish kelajak uchun juda muhim.
+        </p>
+        <a href="#explore" class="primary-btn" data-i18n="learn">O‘rganishni davom ettirish →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">🌊 DEEP<span>OCEAN</span></a>
+    <p data-i18n="footer">Okeanni o‘rganing. Okeanni asrang.</p>
+    <small>© 2026 DEEP OCEAN</small>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
